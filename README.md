@@ -1,0 +1,3 @@
+# Spam Email Classifier
+
+A Machine Learning-based Spam Email Classifier that identifies whether a text message or email is **Spam or Ham (Not Spam)**. The project uses Natural Language Processing (NLP) techniques such as text preprocessing, tokenization, and TF-IDF vectorization to convert text into numerical features. Multiple machine learning algorithms are trained and evaluated to find the most effective model for spam detection.
